@@ -8,7 +8,6 @@ Cozine is a Discord bot that helps server owners spot Roblox exploiters and chea
 
 - [Home](https://cozine.xyz/) - overview of Cozine
 - [How it works](https://cozine.xyz/how-it-works/) - scan, alert, and panel workflow
-- [Changelog](https://cozine.xyz/changelog/) - notable updates
 - [Privacy Policy](https://cozine.xyz/privacy/) - what data is collected and how it's handled
 - [Terms of Service](https://cozine.xyz/tos/) - rules for using Cozine
 - [API Terms of Service](https://cozine.xyz/api-tos/) - rules for using the Cozine API

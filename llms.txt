@@ -8,7 +8,6 @@ Cozine is currently in beta.
 
 - [Home](https://cozine.xyz/): Overview of Cozine, setup steps, features, and FAQ.
 - [How it works](https://cozine.xyz/how-it-works/): How Cozine scans users, detects flagged Roblox exploiters, sends alerts, and supports moderation actions.
-- [Changelog](https://cozine.xyz/changelog/): Notable updates to the Cozine bot, website, and panel.
 - [Panel](https://panel.cozine.xyz/): Web panel for eligible users to sign in with Discord and manage servers, scan history, Roblox profiles, API access, preferences, and support tickets.
 - [Privacy Policy](https://cozine.xyz/privacy/): Data collection, use, retention, deletion, and privacy controls.
 - [Terms of Service](https://cozine.xyz/tos/): Terms for using Cozine.
