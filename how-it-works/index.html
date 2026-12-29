@@ -12,7 +12,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="stylesheet" href="../style.css?v=20261229b">
+    <link rel="stylesheet" href="../style.css?v=20261230d">
 </head>
 <body class="legal">
     <header class="site-head">
@@ -37,42 +37,46 @@
             <a class="nav-btn active" href="../how-it-works/" aria-current="page">How it works</a>
         </nav>
         <div class="content active">
-            <p class="last-updated"><strong>Last Updated:</strong> December 29, 2026</p>
+            <p class="last-updated"><strong>Last Updated:</strong> December 30, 2026</p>
 
             <div class="highlight">
-                <p>Cozine checks Discord users against records of Roblox exploiters and cheating servers. It can scan users on demand, check every member already in your server, and watch new members as they join.</p>
+                <p>Cozine checks Discord users against records of Roblox exploiters and cheating servers. It can scan users on demand, check every member already in your server, and monitor new members as they join.</p>
             </div>
 
-            <h2>1. Add Cozine to your server</h2>
-            <p>Invite Cozine with the permissions it asks for. For automatic join checks, it needs View Channels, Send Messages, Embed Links, Read Message History, and Manage Webhooks in the log channel. If you want automatic kicks, add Kick Members manually in Discord. You can also install Cozine as a user app to use slash commands anywhere. See the <a href="../">homepage setup steps</a> for the full permission list.</p>
+            <h2>Add Cozine to your server</h2>
+            <p>Invite Cozine with the requested permissions. For automatic join checks, it needs <code>View Channels</code>, <code>Send Messages</code>, <code>Embed Links</code>, <code>Read Message History</code>, and <code>Manage Webhooks</code> in the log channel. To enable automatic kicks, grant Kick Members manually in Discord. You can also install Cozine as a user app to run slash commands anywhere. Refer to the <a href="../">homepage setup steps</a> for the full permission list.</p>
 
-            <h2>2. Scan a user on demand</h2>
-            <p>Use <code>/skid</code> on any Discord user. Cozine checks the servers linked to that user against its records and can also look up their Roblox account. Results appear in Discord and stay private by default. All scan modes need Exclusive access. Detailed and Ultra Detailed modes show more server details. You can turn the Roblox check on or off.</p>
+            <h2>Scan a user on demand</h2>
+            <p>Run <code>/skid</code> on any Discord user. Cozine checks their linked servers against its records and can optionally look up their Roblox account. Results appear privately in Discord by default. All scan modes require Exclusive access, with Detailed and Ultra Detailed modes providing more server information.</p>
 
-            <h2>3. Check members already in your server</h2>
-            <p>Server admins can run <code>/trace</code> to scan every current member in the server. Cozine compares each member against its records and lists anyone with matches. Results can be sorted by matches, name, or ID, and can be downloaded as CSV, JSON, or TXT. Large servers may take a while because every member is checked.</p>
+            <h2>Check existing server members</h2>
+            <p>Server admins can run <code>/trace</code> to scan every current member. Cozine checks each member against its records and lists any matches. Results can be sorted by matches, name, or ID, and exported as CSV, JSON, or TXT. Large servers may take longer since every member is checked.</p>
 
-            <h2>4. Set up automatic scanning for new joins</h2>
-            <p>Server admins can run <code>/trace_setup</code> to turn on join checks. Pick a log channel, choose Alert or Kick, and set a threshold from 1 to 100. If a new member is found in at least that many monitored servers, Cozine triggers the action you picked. Alert posts a message in the log channel and lets moderators decide. Kick removes the member and logs the action, and only works when Cozine has the Kick Members permission. To turn it off, run <code>/trace_setup_clear</code>.</p>
+            <h2>Set up automatic join scanning</h2>
+            <p>Server admins can run <code>/trace_setup</code> to enable join checks. Select a log channel, choose Alert or Kick, and set a threshold from 1 to 100. If a new member is found in at least that many monitored servers, Cozine takes the selected action. Alert posts a message in the log channel for moderators to review, while Kick removes the member and logs it (requires the Kick Members permission). Run <code>/trace_setup_clear</code> to disable this.</p>
 
-            <h2>5. Review alerts and take action</h2>
-            <p>Alerts give your moderators the information Cozine found so they can review the user before taking action. Alert-only setup is the safest start. Use Kick only if you trust the threshold and have given Cozine the Kick Members permission. Moderators make the final call on bans, kicks, and appeals.</p>
+            <h2>Review alerts and take action</h2>
+            <p>Alerts give moderators the details needed to review a user before acting. Alert-only is the safest starting point; only enable Kick if you trust your threshold and have granted Kick Members. Moderators always make the final call on bans, kicks, and server appeals.</p>
 
-            <h2>6. Manage your servers in the panel</h2>
-            <p>The <a href="https://panel.cozine.xyz" target="_blank" rel="noopener">Cozine Panel</a> lets you sign in with Discord to view your servers, Roblox profiles, API access, preferences, and support tickets. Server managers can also set up or change automatic scanning from the panel when Cozine has the needed permissions in the server. Some panel features need the bot to be added to the server or require Exclusive access.</p>
+            <h2>Manage your servers in the panel</h2>
+            <p>Sign in to the <a href="https://panel.cozine.xyz" target="_blank" rel="noopener">Cozine Panel</a> with Discord to view your servers, Roblox profiles, API access, preferences, and support tickets. Server managers can also configure automatic scanning directly from the panel if Cozine has the required permissions. Some features require the bot to be in the server or Exclusive access.</p>
 
             <h2>Privacy and appeals</h2>
-            <ul>
-                <li><code>/privacy</code> controls command error logging and whether your user ID is included.</li>
-                <li>Flags are based on documented evidence, but mistakes can happen. Users can appeal in the <a href="https://discord.gg/3ZBebypZJS" target="_blank" rel="noopener">support server</a> or with a panel ticket.</li>
-                <li>Use Cozine for moderation and safety only. Do not harass, target, or dox users.</li>
-                <li>Read the <a href="../privacy/">Privacy Policy</a> and <a href="../tos/">Terms of Service</a> for data and rules.</li>
-            </ul>
+            <p><code>/privacy</code> controls command error logging and whether your user ID is included.</p>
+            <p>Flags are based on documented evidence, though mistakes can happen. Users can appeal in the <a href="https://discord.gg/3ZBebypZJS" target="_blank" rel="noopener">support server</a> or via a panel ticket.</p>
+            <p>Use Cozine strictly for moderation and safety. Do not harass, target, or dox users.</p>
+            <p>Review the <a href="../privacy/">Privacy Policy</a> and <a href="../tos/">Terms of Service</a> for full data details and rules.</p>
         </div>
         <footer>
             <p>Cozine Discord Bot</p>
         </footer>
     </div>
+
+  <a class="discord-pill" href="https://discord.gg/3ZBebypZJS" target="_blank" rel="noopener" aria-label="Support server">
+    <svg class="discord-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+    <span>Support server</span>
+  </a>
+
     <script defer src="../static/common.js?v=20261229a"></script>
 </body>
 </html>
