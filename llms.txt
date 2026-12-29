@@ -1,0 +1,27 @@
+# Cozine
+
+> Cozine is a Discord security bot that helps server moderators identify and flag Roblox exploiters and cheaters. It supports on-demand scans, join alerts, and moderation workflows through Discord commands and the Cozine panel.
+
+Cozine is currently in beta.
+
+## Key pages
+
+- [Home](https://cozine.xyz/): Overview of Cozine, setup steps, features, and FAQ.
+- [How it works](https://cozine.xyz/how-it-works/): How Cozine scans users, detects flagged Roblox exploiters, sends alerts, and supports moderation actions.
+- [Changelog](https://cozine.xyz/changelog/): Notable updates to the Cozine bot, website, and panel.
+- [Panel](https://panel.cozine.xyz/): Web panel for eligible users to sign in with Discord and manage servers, scan history, Roblox profiles, API access, preferences, and support tickets.
+- [Privacy Policy](https://cozine.xyz/privacy/): Data collection, use, retention, deletion, and privacy controls.
+- [Terms of Service](https://cozine.xyz/tos/): Terms for using Cozine.
+- [API Terms of Service](https://cozine.xyz/api-tos/): Terms for Cozine API access and usage.
+
+## Summary
+
+- Purpose: Help Discord moderators detect and respond to flagged Roblox exploiters and cheaters.
+- Core capabilities: User scans, join checks, server member traces, moderator alerts, optional automated kick actions (where configured), and panel-based settings.
+- Access: Cozine is strictly exclusive. Eligibility and availability are subject to Cozine terms and beta status.
+- Contact/support: [Discord support server](https://discord.gg/3ZBebypZJS)
+
+## Optional
+
+- [Robots](https://cozine.xyz/robots.txt)
+- [Sitemap](https://cozine.xyz/sitemap.xml)
